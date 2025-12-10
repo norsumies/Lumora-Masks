@@ -62,7 +62,7 @@ export function ProductShowcase() {
 
             <div className="flex flex-col sm:flex-row gap-4 items-center">
               <Button size="lg" className="w-full sm:w-auto rounded-full px-12 h-16 text-xl">
-                Add to Cart - $299
+                Add to Cart - $120
               </Button>
               <p className="text-xs text-muted-foreground mt-2 sm:mt-0">
                 Free Shipping & 90-Day Guarantee
