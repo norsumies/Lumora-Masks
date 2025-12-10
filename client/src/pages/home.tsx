@@ -32,7 +32,7 @@ export default function Home() {
             <p className="text-lg mb-8 text-white/90">
               Turn your living room into a sanctuary. The Lumora mask is wireless, lightweight, and designed for your busy life.
             </p>
-            <Button variant="outline" className="bg-transparent text-white border-white hover:bg-white hover:text-black rounded-full px-8 h-12">
+            <Button variant="outline" className="bg-transparent text-white border-white hover:bg-white hover:text-black rounded-full px-10 h-14 text-lg">
               Discover the Lifestyle
             </Button>
           </div>
@@ -47,7 +47,7 @@ export default function Home() {
             <p className="text-lg text-primary-foreground/90 mb-10">
               Try Lumora risk-free for 90 days. If you don't see results, we'll give you a full refund.
             </p>
-            <Button size="lg" variant="secondary" className="bg-white text-primary hover:bg-white/90 rounded-full px-12 h-14 text-lg font-bold">
+            <Button size="lg" variant="secondary" className="bg-white text-primary hover:bg-white/90 rounded-full px-14 h-16 text-xl font-bold">
               Shop Now
             </Button>
           </div>
