@@ -132,7 +132,7 @@ export default function Results() {
               </p>
               <Link href="/#product-showcase">
                 <Button size="lg" className="rounded-full px-10 h-14 text-lg shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
-                  Start Your Transformation - $120
+                  Start Your Transformation
                 </Button>
               </Link>
             </div>
