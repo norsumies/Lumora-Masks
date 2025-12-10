@@ -18,7 +18,7 @@ export default function Results() {
   const cases = [
     {
       id: 1,
-      name: "Linda, 54",
+      name: "Linda, 62",
       weeks: 8,
       concern: "Deep wrinkles & loss of elasticity",
       quote: "I thought surgery was my only option. Lumora proved me wrong in 2 months.",
@@ -131,7 +131,7 @@ export default function Results() {
                 Join thousands of women who have rediscovered their radiance. Try it risk-free for 90 days.
               </p>
               <Link href="/#product-showcase">
-                <Button size="lg" className="rounded-full px-12 h-16 text-xl shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+                <Button size="lg" className="rounded-full px-10 h-14 text-lg shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
                   Start Your Transformation - $120
                 </Button>
               </Link>
