@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { Logo } from "@/components/ui/logo";
 
 export function Footer() {
   return (
@@ -6,7 +7,7 @@ export function Footer() {
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div className="col-span-1 md:col-span-1">
-            <h3 className="text-xl font-heading font-bold mb-4">LUMORA</h3>
+            <Logo className="mb-6" />
             <p className="text-sm text-muted-foreground leading-relaxed">
               Bringing professional clinical skincare technology to the comfort of your home.
             </p>

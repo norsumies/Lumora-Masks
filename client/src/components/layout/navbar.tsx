@@ -4,6 +4,8 @@ import { Menu, X, ShoppingBag } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
+import { Logo } from "@/components/ui/logo";
+
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -19,35 +21,35 @@ export function Navbar() {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-white/80 backdrop-blur-md shadow-sm py-4" : "bg-transparent py-6"
+        isScrolled ? "bg-white/95 backdrop-blur-md shadow-sm py-4" : "bg-transparent py-6"
       }`}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <Link href="/">
-          <a className="text-2xl font-heading font-bold tracking-widest text-foreground">
-            LUMORA
+          <a>
+            <Logo light={!isScrolled} />
           </a>
         </Link>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex items-center space-x-8">
-          <Link href="/"><a className="text-sm font-medium hover:text-primary transition-colors">Shop</a></Link>
-          <Link href="/"><a className="text-sm font-medium hover:text-primary transition-colors">Science</a></Link>
-          <Link href="/"><a className="text-sm font-medium hover:text-primary transition-colors">Reviews</a></Link>
-          <Link href="/"><a className="text-sm font-medium hover:text-primary transition-colors">FAQ</a></Link>
+        <div className="hidden md:flex items-center space-x-10">
+          <Link href="/"><a className={`text-sm font-medium transition-colors tracking-wide uppercase ${isScrolled ? 'text-foreground hover:text-primary' : 'text-white hover:text-white/80'}`}>Shop</a></Link>
+          <Link href="/"><a className={`text-sm font-medium transition-colors tracking-wide uppercase ${isScrolled ? 'text-foreground hover:text-primary' : 'text-white hover:text-white/80'}`}>Science</a></Link>
+          <Link href="/"><a className={`text-sm font-medium transition-colors tracking-wide uppercase ${isScrolled ? 'text-foreground hover:text-primary' : 'text-white hover:text-white/80'}`}>Reviews</a></Link>
+          <Link href="/"><a className={`text-sm font-medium transition-colors tracking-wide uppercase ${isScrolled ? 'text-foreground hover:text-primary' : 'text-white hover:text-white/80'}`}>FAQ</a></Link>
         </div>
 
         {/* Icons */}
         <div className="hidden md:flex items-center space-x-4">
-          <Button variant="ghost" size="icon" className="hover:bg-transparent hover:text-primary">
-            <ShoppingBag className="w-5 h-5" />
+          <Button variant="ghost" size="icon" className={`hover:bg-transparent ${isScrolled ? 'text-foreground hover:text-primary' : 'text-white hover:text-white/80'}`}>
+            <ShoppingBag className="w-5 h-5" strokeWidth={1.5} />
           </Button>
         </div>
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden"
+          className={`md:hidden ${isScrolled ? 'text-foreground' : 'text-white'}`}
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
         >
           {isMobileMenuOpen ? <X /> : <Menu />}
