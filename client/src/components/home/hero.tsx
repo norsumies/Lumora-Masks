@@ -10,18 +10,19 @@ export function Hero() {
         <img 
           src={heroImage} 
           alt="Woman wearing Lumora LED Mask" 
-          className="w-full h-full object-cover object-center"
+          className="w-full h-full object-cover object-[center_30%] md:object-right"
         />
-        <div className="absolute inset-0 bg-black/10" /> {/* Subtle overlay */}
+        {/* Gradient overlay for better text readability without obscuring the image subject */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/30 to-transparent" />
       </div>
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-6 h-full flex flex-col justify-center items-start text-white">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0, x: -30 }}
+          animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="max-w-2xl"
+          className="max-w-xl"
         >
           <span className="inline-block px-3 py-1 mb-6 text-xs font-semibold tracking-widest uppercase bg-white/20 backdrop-blur-md rounded-full border border-white/30">
             Clinical Grade Skincare

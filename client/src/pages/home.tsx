@@ -25,7 +25,7 @@ export default function Home() {
               alt="Relaxing with Lumora" 
               className="w-full h-full object-cover"
             />
-            <div className="absolute inset-0 bg-black/20" />
+            <div className="absolute inset-0 bg-black/40" />
           </div>
           <div className="relative z-10 text-center text-white max-w-2xl px-6">
             <h2 className="text-4xl md:text-5xl font-heading mb-6">Spa Day, Every Day</h2>
