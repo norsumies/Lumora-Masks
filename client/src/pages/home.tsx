@@ -47,9 +47,11 @@ export default function Home() {
             <p className="text-lg text-primary-foreground/90 mb-10">
               Try Lumora risk-free for 90 days. If you don't see results, we'll give you a full refund.
             </p>
-            <Button size="lg" variant="secondary" className="bg-white text-primary hover:bg-white/90 rounded-full px-14 h-16 text-xl font-bold">
-              Shop Now
-            </Button>
+            <a href="https://lumora-9831.bigcartel.com/product/lumora-regenmask" target="_blank" rel="noopener noreferrer">
+              <Button size="lg" variant="secondary" className="bg-white text-primary hover:bg-white/90 rounded-full px-14 h-16 text-xl font-bold">
+                Shop Now
+              </Button>
+            </a>
           </div>
         </section>
       </main>

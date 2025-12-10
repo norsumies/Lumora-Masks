@@ -34,7 +34,7 @@ export function Hero() {
             Experience the power of professional LED light therapy. Reduce wrinkles, clear acne, and reveal your natural radiance in just 10 minutes a day.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <a href="#product-showcase">
+            <a href="https://lumora-9831.bigcartel.com/product/lumora-regenmask" target="_blank" rel="noopener noreferrer">
               <Button size="lg" className="bg-white text-black hover:bg-white/90 rounded-full px-10 h-16 text-lg font-semibold">
                 Shop The Mask
               </Button>

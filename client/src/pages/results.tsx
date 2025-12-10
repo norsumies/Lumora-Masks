@@ -130,7 +130,7 @@ export default function Results() {
               <p className="text-lg text-muted-foreground mb-10">
                 Join thousands of women who have rediscovered their radiance. Try it risk-free for 90 days.
               </p>
-              <Link href="/#product-showcase">
+              <Link href="https://lumora-9831.bigcartel.com/product/lumora-regenmask" target="_blank" rel="noopener noreferrer">
                 <Button size="lg" className="rounded-full px-10 h-14 text-lg shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
                   Start Your Transformation
                 </Button>

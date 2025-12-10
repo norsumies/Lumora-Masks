@@ -61,9 +61,11 @@ export function ProductShowcase() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 items-center">
-              <Button size="lg" className="w-full sm:w-auto rounded-full px-12 h-16 text-xl">
-                Add to Cart - $120
-              </Button>
+              <a href="https://lumora-9831.bigcartel.com/product/lumora-regenmask" target="_blank" rel="noopener noreferrer">
+                <Button size="lg" className="w-full sm:w-auto rounded-full px-12 h-16 text-xl">
+                  Add to Cart - $120
+                </Button>
+              </a>
               <p className="text-xs text-muted-foreground mt-2 sm:mt-0">
                 Free Shipping & 90-Day Guarantee
               </p>
