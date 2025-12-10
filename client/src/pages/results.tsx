@@ -3,19 +3,16 @@ import { Footer } from "@/components/layout/footer";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 
-// Case 1: Wrinkles
-import wrinklesBefore from "@assets/stock_images/older_woman_with_wri_4ef5643b.jpg";
-import wrinklesAfter from "@assets/stock_images/older_woman_smooth_s_a3032c39.jpg";
+// Case 1: Wrinkles (Linda)
+import lindaComparison from "@assets/elderly-woman-shows-smoother-glowing-skin-before-after-wrinkle_1765383277838.jpg";
 
-// Case 2: Texture/Spots
-import spotsBefore from "@assets/stock_images/mature_woman_with_su_3b0d7f17.jpg";
-import spotsAfter from "@assets/stock_images/mature_woman_clear_s_e855ba03.jpg";
+// Case 2: Texture/Spots (Margaret)
+import margaretComparison from "@assets/aging-skin-changes-collage-photos-600nw-2440513079_1765383277941.jpg";
 
-// Case 3: Eyes
-import eyesBefore from "@assets/stock_images/middle_aged_woman_ey_f5a3a561.jpg";
-import eyesAfter from "@assets/stock_images/middle_aged_woman_sm_8dfb530e.jpg";
+// Case 3: Eyes (Susan)
+import susanComparison from "@assets/istockphoto-1271005709-612x612_1765383277905.jpg";
 
 export default function Results() {
   const cases = [
@@ -25,8 +22,7 @@ export default function Results() {
       weeks: 8,
       concern: "Deep wrinkles & loss of elasticity",
       quote: "I thought surgery was my only option. Lumora proved me wrong in 2 months.",
-      beforeImage: wrinklesBefore,
-      afterImage: wrinklesAfter
+      comparisonImage: lindaComparison
     },
     {
       id: 2,
@@ -34,8 +30,7 @@ export default function Results() {
       weeks: 12,
       concern: "Sun spots & uneven texture",
       quote: "My skin feels thicker and more resilient. The dark spots have faded significantly.",
-      beforeImage: spotsBefore,
-      afterImage: spotsAfter
+      comparisonImage: margaretComparison
     },
     {
       id: 3,
@@ -43,8 +38,7 @@ export default function Results() {
       weeks: 6,
       concern: "Fine lines around eyes",
       quote: "The 'crow's feet' are barely visible now. I look rested even when I'm tired.",
-      beforeImage: eyesBefore,
-      afterImage: eyesAfter
+      comparisonImage: susanComparison
     }
   ];
 
@@ -105,37 +99,17 @@ export default function Results() {
 
                   {/* Images Comparison */}
                   <div className={`order-1 ${index % 2 === 1 ? 'lg:order-1' : 'lg:order-2'}`}>
-                    <div className="grid grid-cols-2 gap-4">
-                      <div className="space-y-3">
-                        <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-inner bg-secondary/10">
-                          <img 
-                            src={item.beforeImage} 
-                            alt={`Before result for ${item.name}`} 
-                            className="w-full h-full object-cover" 
-                          />
-                          <div className="absolute top-3 left-3 bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
-                            Before
-                          </div>
-                        </div>
+                    <div className="relative rounded-2xl overflow-hidden shadow-lg ring-1 ring-black/5 group">
+                      <img 
+                        src={item.comparisonImage} 
+                        alt={`Before and After result for ${item.name}`} 
+                        className="w-full h-auto object-cover" 
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+                        <span className="text-white text-sm font-medium tracking-wider uppercase">
+                          Unretouched Results
+                        </span>
                       </div>
-                      
-                      <div className="space-y-3">
-                        <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-lg ring-1 ring-black/5">
-                          <img 
-                            src={item.afterImage} 
-                            alt={`After result for ${item.name}`} 
-                            className="w-full h-full object-cover" 
-                          />
-                          <div className="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
-                            After
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="flex items-center justify-center gap-2 mt-4 text-xs text-muted-foreground uppercase tracking-widest">
-                      <span>Day 1</span>
-                      <ArrowRight className="w-3 h-3" />
-                      <span>Week {item.weeks}</span>
                     </div>
                   </div>
 
