@@ -1,0 +1,47 @@
+import { motion } from "framer-motion";
+import { Button } from "@/components/ui/button";
+import heroImage from "@assets/generated_images/woman_wearing_led_therapy_mask.png";
+
+export function Hero() {
+  return (
+    <section className="relative h-screen w-full overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <img 
+          src={heroImage} 
+          alt="Woman wearing Lumora LED Mask" 
+          className="w-full h-full object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-black/10" /> {/* Subtle overlay */}
+      </div>
+
+      {/* Content */}
+      <div className="relative z-10 container mx-auto px-6 h-full flex flex-col justify-center items-start text-white">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="max-w-2xl"
+        >
+          <span className="inline-block px-3 py-1 mb-6 text-xs font-semibold tracking-widest uppercase bg-white/20 backdrop-blur-md rounded-full border border-white/30">
+            Clinical Grade Skincare
+          </span>
+          <h1 className="text-5xl md:text-7xl font-heading font-medium leading-tight mb-6 text-shadow-sm">
+            Future Skin <br/> Is Here
+          </h1>
+          <p className="text-lg md:text-xl mb-8 text-white/90 font-light max-w-lg">
+            Experience the power of professional LED light therapy. Reduce wrinkles, clear acne, and reveal your natural radiance in just 10 minutes a day.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <Button size="lg" className="bg-white text-black hover:bg-white/90 rounded-full px-8 h-14 text-base font-semibold">
+              Shop The Mask
+            </Button>
+            <Button size="lg" variant="outline" className="text-white border-white hover:bg-white/20 rounded-full px-8 h-14 text-base">
+              See Results
+            </Button>
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
