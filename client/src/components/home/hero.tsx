@@ -34,12 +34,16 @@ export function Hero() {
             Experience the power of professional LED light therapy. Reduce wrinkles, clear acne, and reveal your natural radiance in just 10 minutes a day.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="bg-white text-black hover:bg-white/90 rounded-full px-10 h-16 text-lg font-semibold">
-              Shop The Mask
-            </Button>
-            <Button size="lg" variant="outline" className="text-white border-white hover:bg-white/20 rounded-full px-10 h-16 text-lg">
-              See Results
-            </Button>
+            <a href="#product-showcase">
+              <Button size="lg" className="bg-white text-black hover:bg-white/90 rounded-full px-10 h-16 text-lg font-semibold">
+                Shop The Mask
+              </Button>
+            </a>
+            <a href="/results">
+              <Button size="lg" variant="outline" className="text-white border-white hover:bg-white/20 rounded-full px-10 h-16 text-lg">
+                See Results
+              </Button>
+            </a>
           </div>
         </motion.div>
       </div>

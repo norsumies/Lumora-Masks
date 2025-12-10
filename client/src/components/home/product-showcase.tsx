@@ -5,7 +5,7 @@ import productImage from "@assets/generated_images/lumora_led_mask_product_shot.
 
 export function ProductShowcase() {
   return (
-    <section className="py-24 bg-secondary/20 overflow-hidden">
+    <section id="product-showcase" className="py-24 bg-secondary/20 overflow-hidden">
       <div className="container mx-auto px-6">
         <div className="flex flex-col lg:flex-row items-center gap-16">
           
