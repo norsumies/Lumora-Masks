@@ -125,7 +125,7 @@ export default function Results() {
               <div className="absolute bottom-[-20%] right-[-10%] w-[50%] h-[50%] bg-rose-200/30 rounded-full blur-[100px]" />
             </div>
 
-            <div className="relative z-10 max-w-2xl mx-auto">
+            <div className="relative z-10 max-w-2xl mx-auto flex flex-col items-center">
               <h2 className="text-3xl md:text-5xl font-heading mb-6">Ready to start your journey?</h2>
               <p className="text-lg text-muted-foreground mb-10">
                 Join thousands of women who have rediscovered their radiance. Try it risk-free for 90 days.
